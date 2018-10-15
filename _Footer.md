@@ -1,0 +1,1 @@
+* [Zápisnica 9.10.2018](https://github.com/TIS2018-FMFI/rebricek-bezcov/wiki/Z%C3%A1pisnica---9.10.2018)
