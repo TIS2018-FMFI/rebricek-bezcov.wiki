@@ -1,5 +1,5 @@
 # Zápisnica zo stretnutia č.1
-**dátum:** 9.10.2018(utorok) 
+**dátum:** 9.10.2018 (utorok) 
 
 **čas:** 11:20-13:00
 
