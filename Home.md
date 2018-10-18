@@ -1,7 +1,5 @@
-Názov projektu: 
-Program na výpočet umiestnenia pretekárov  v rebríčku
+## Program na výpočet umiestnenia pretekárov  v rebríčku ##
 
-Názov tímu:
-Samafor
-
-Členovia tímu:
+Tvorba Informačných Systémov 2018
+ 
+tím Semafor
