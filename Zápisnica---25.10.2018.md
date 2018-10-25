@@ -22,4 +22,4 @@ prítomní všetci členovia (4)
 Monika - spraviť 3.1, spojiť a spraviť 3.3+3.5
 Jožko - skontrolovať 3.4, 3.6, 3.7, 3.8
 Adam - 3.4
-Tomáš - zápisnica
+Tomáš - spustenie programu, štruktúra vstupného súboru, pridanie vstupného súboru
