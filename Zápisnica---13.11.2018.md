@@ -4,10 +4,14 @@
 prítomní: Tomáš, Adam, Monika (nezúčastnil sa Jozef Mizerík)
 
 ## Agenda:
-* rozdelenie systému na časti(moduly)
-*
+* rozvrhnúť rozdelenie systému na časti(moduly)
+* prediskutovaž vstupy, výstupy a funkciu
+* spoločne navrhnúť Use-Case diagram
+* na Use-Case Diagrame ukázať a prediskutovať chod programu
+* rozvrhnúť vzťahy medzi modulmi a ich vzájomnú komunikáciu
+
 ## Výsledok stretnutia:
-* všetky body agendy splnené
+* body agendy splnené
 
 ### Plán do daľšieho stretnutia:
 * práca na návrhu 
