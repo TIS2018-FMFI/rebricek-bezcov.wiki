@@ -1,7 +1,7 @@
 # Zápisnica zo stretnutia č.5
 **dátum:** 13.11.2018 (streda) 
 
-prítomní: Tomáš, Adam, Monika (nezúčastnil sa Jozef Mizerík)
+prítomní: Tomáš, Adam, Monika (nezúčastnil sa Jozef Mizerík, dôvod: nedozvedel som sa o stretnutí)
 
 ## Agenda:
 * rozvrhnúť rozdelenie systému na časti(moduly)
